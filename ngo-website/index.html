@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helping Hands NGO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom CSS for animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        
+        .delay-1 { animation-delay: 0.3s; }
+        .delay-2 { animation-delay: 0.6s; }
+        .delay-3 { animation-delay: 0.9s; }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #3b82f6;
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2563eb;
+        }
+        
+        /* Form validation styles */
+        .error {
+            border-color: #ef4444 !important;
+        }
+        
+        .error-message {
+            color: #ef4444;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-blue-600 text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold flex items-center">
+                <i class="fas fa-hands-helping mr-2"></i>
+                Helping Hands
+            </a>
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="hover:text-blue-200 transition">Home</a>
+                <a href="#about" class="hover:text-blue-200 transition">About Us</a>
+                <a href="#volunteer" class="hover:text-blue-200 transition">Volunteer</a>
+                <a href="#contact" class="hover:text-blue-200 transition">Contact</a>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blue-700 px-4 py-2">
+            <a href="#home" class="block py-2 hover:text-blue-200 transition">Home</a>
+            <a href="#about" class="block py-2 hover:text-blue-200 transition">About Us</a>
+            <a href="#volunteer" class="block py-2 hover:text-blue-200 transition">Volunteer</a>
+            <a href="#contact" class="block py-2 hover:text-blue-200 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-blue-500 text-white py-20 md:py-32">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl mx-auto text-center fade-in">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">Together We Can Make a Difference</h1>
+                <p class="text-xl mb-8">Join our mission to create positive change in communities around the world.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#volunteer" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-100 transition duration-300 transform hover:scale-105 delay-1">Become a Volunteer</a>
+                    <a href="#about" class="bg-transparent border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition duration-300 transform hover:scale-105 delay-2">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 rounded-lg bg-blue-50 transform hover:scale-105 transition duration-300 fade-in delay-1">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">1,250+</div>
+                    <div class="text-gray-700">Volunteers</div>
+                </div>
+                <div class="p-6 rounded-lg bg-blue-50 transform hover:scale-105 transition duration-300 fade-in delay-2">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">85+</div>
+                    <div class="text-gray-700">Communities Served</div>
+                </div>
+                <div class="p-6 rounded-lg bg-blue-50 transform hover:scale-105 transition duration-300 fade-in delay-3">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">15+</div>
+                    <div class="text-gray-700">Years of Service</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">About Helping Hands</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 fade-in">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" 
+                         alt="Volunteers working together" 
+                         class="rounded-lg shadow-xl w-full h-auto object-cover">
+                </div>
+                <div class="lg:w-1/2 fade-in delay-1">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Story</h3>
+                    <p class="text-gray-600 mb-6">Founded in 2008, Helping Hands began as a small group of passionate individuals determined to make a difference in their local community. What started as weekend food drives has grown into an international organization with programs spanning education, healthcare, and disaster relief.</p>
+                    
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Mission</h3>
+                    <p class="text-gray-600 mb-6">We believe in empowering communities through sustainable solutions. Our mission is to create lasting change by addressing root causes of poverty, inequality, and lack of access to basic needs.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i class="fas fa-check-circle text-blue-600"></i>
+                            </div>
+                            <p class="ml-3 text-gray-600">Over 250 projects completed worldwide</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i class="fas fa-check-circle text-blue-600"></i>
+                            </div>
+                            <p class="ml-3 text-gray-600">90% of donations go directly to programs</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i class="fas fa-check-circle text-blue-600"></i>
+                            </div>
+                            <p class="ml-3 text-gray-600">Recognized by the UN for humanitarian work</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Form Section -->
+    <section id="volunteer" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12 fade-in">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Join Our Volunteer Team</h2>
+                    <p class="text-xl text-gray-600">Fill out the form below to start your journey with us</p>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+                </div>
+                
+                <form id="volunteerForm" class="bg-blue-50 rounded-lg shadow-md p-6 md:p-8 fade-in delay-1">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="firstName" class="block text-gray-700 font-medium mb-2">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" 
+                                   class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+                            <div id="firstNameError" class="error-message">Please enter your first name</div>
+                        </div>
+                        <div>
+                            <label for="lastName" class="block text-gray-700 font-medium mb-2">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" 
+                                   class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+                            <div id="lastNameError" class="error-message">Please enter your last name</div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-700 font-medium mb-2">Email *</label>
+                        <input type="email" id="email" name="email" 
+                               class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+                        <div id="emailError" class="error-message">Please enter a valid email address</div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" 
+                               class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="interests" class="block text-gray-700 font-medium mb-2">Areas of Interest *</label>
+                        <select id="interests" name="interests" multiple
+                                class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition h-auto">
+                            <option value="education">Education</option>
+                            <option value="healthcare">Healthcare</option>
+                            <option value="environment">Environment</option>
+                            <option value="disaster">Disaster Relief</option>
+                            <option value="community">Community Development</option>
+                            <option value="fundraising">Fundraising</option>
+                        </select>
+                        <div id="interestsError" class="error-message">Please select at least one area of interest</div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="availability" class="block text-gray-700 font-medium mb-2">Availability *</label>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div>
+                                <input type="checkbox" id="weekdays" name="availability" value="weekdays" class="mr-2">
+                                <label for="weekdays">Weekdays</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="weekends" name="availability" value="weekends" class="mr-2">
+                                <label for="weekends">Weekends</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="mornings" name="availability" value="mornings" class="mr-2">
+                                <label for="mornings">Mornings</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="evenings" name="availability" value="evenings" class="mr-2">
+                                <label for="evenings">Evenings</label>
+                            </div>
+                        </div>
+                        <div id="availabilityError" class="error-message">Please select at least one availability option</div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-700 font-medium mb-2">Why do you want to volunteer with us?</label>
+                        <textarea id="message" name="message" rows="4"
+                                  class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition"></textarea>
+                    </div>
+                    
+                    <div class="flex items-center mb-6">
+                        <input type="checkbox" id="agree" name="agree" class="mr-2">
+                        <label for="agree">I agree to the <a href="#" class="text-blue-600 hover:underline">terms and conditions</a> *</label>
+                        <div id="agreeError" class="error-message">You must agree to the terms</div>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition duration-300 transform hover:scale-105">
+                        Submit Application
+                    </button>
+                </form>
+                
+                <div id="successMessage" class="hidden mt-6 p-6 bg-green-100 text-green-800 rounded-lg fade-in">
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-2xl mr-3"></i>
+                        <div>
+                            <h3 class="font-bold text-lg">Thank You!</h3>
+                            <p>Your volunteer application has been submitted successfully. We'll contact you soon.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">What Our Volunteers Say</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md transform hover:scale-105 transition duration-300 fade-in delay-1">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Sarah J." class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Sarah J.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Volunteering with Helping Hands has been life-changing. The team is supportive and the impact we make is real. I've grown so much through this experience."</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md transform hover:scale-105 transition duration-300 fade-in delay-2">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael T." class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Michael T.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"I've volunteered with many organizations, but Helping Hands stands out. Their approach to sustainable solutions is what convinced me to join long-term."</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md transform hover:scale-105 transition duration-300 fade-in delay-3">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Priya K." class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Priya K.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"The training and support I received as a new volunteer were exceptional. I felt prepared and valued from day one. Highly recommend getting involved!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-blue-600 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
+                <div class="w-20 h-1 bg-white mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="fade-in delay-1">
+                    <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-4"></i>
+                            <p>123 Charity Street, Helping City, HC 12345</p>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-phone-alt mt-1 mr-4"></i>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope mt-1 mr-4"></i>
+                            <p>info@helpinghands.org</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="text-xl font-bold mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-2xl hover:text-blue-200 transition"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="text-2xl hover:text-blue-200 transition"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="text-2xl hover:text-blue-200 transition"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-2xl hover:text-blue-200 transition"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="text-2xl hover:text-blue-200 transition"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in delay-2">
+                    <h3 class="text-2xl font-bold mb-6">Send Us a Message</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="contactName" class="block mb-2">Your Name</label>
+                            <input type="text" id="contactName" class="w-full px-4 py-2 rounded-lg bg-blue-700 border border-blue-500 focus:outline-none focus:ring-2 focus:ring-white placeholder-blue-300">
+                        </div>
+                        <div>
+                            <label for="contactEmail" class="block mb-2">Your Email</label>
+                            <input type="email" id="contactEmail" class="w-full px-4 py-2 rounded-lg bg-blue-700 border border-blue-500 focus:outline-none focus:ring-2 focus:ring-white placeholder-blue-300">
+                        </div>
+                        <div>
+                            <label for="contactMessage" class="block mb-2">Message</label>
+                            <textarea id="contactMessage" rows="4" class="w-full px-4 py-2 rounded-lg bg-blue-700 border border-blue-500 focus:outline-none focus:ring-2 focus:ring-white placeholder-blue-300"></textarea>
+                        </div>
+                        <button type="submit" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-100 transition duration-300">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Helping Hands</h3>
+                    <p class="text-gray-400">Creating positive change through community empowerment and sustainable solutions.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="#volunteer" class="text-gray-400 hover:text-white transition">Volunteer</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Programs</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Education</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Healthcare</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Disaster Relief</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Community Development</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">Subscribe to our newsletter for updates.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-lg focus:outline-none text-gray-800 w-full">
+                        <button class="bg-blue-600 px-4 py-2 rounded-r-lg hover:bg-blue-700 transition">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400">
+                <p>&copy; 2023 Helping Hands NGO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-6 right-6 bg-blue-600 text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Back to top button
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Form validation
+        const volunteerForm = document.getElementById('volunteerForm');
+        const successMessage = document.getElementById('successMessage');
+        
+        volunteerForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let isValid = true;
+            
+            // Validate first name
+            const firstName = document.getElementById('firstName');
+            const firstNameError = document.getElementById('firstNameError');
+            if (!firstName.value.trim()) {
+                firstName.classList.add('error');
+                firstNameError.style.display = 'block';
+                isValid = false;
+            } else {
+                firstName.classList.remove('error');
+                firstNameError.style.display = 'none';
+            }
+            
+            // Validate last name
+            const lastName = document.getElementById('lastName');
+            const lastNameError = document.getElementById('lastNameError');
+            if (!lastName.value.trim()) {
+                lastName.classList.add('error');
+                lastNameError.style.display = 'block';
+                isValid = false;
+            } else {
+                lastName.classList.remove('error');
+                lastNameError.style.display = 'none';
+            }
+            
+            // Validate email
+            const email = document.getElementById('email');
+            const emailError = document.getElementById('emailError');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email.value)) {
+                email.classList.add('error');
+                emailError.style.display = 'block';
+                isValid = false;
+            } else {
+                email.classList.remove('error');
+                emailError.style.display = 'none';
+            }
+            
+            // Validate interests
+            const interests = document.getElementById('interests');
+            const interestsError = document.getElementById('interestsError');
+            const selectedInterests = Array.from(interests.selectedOptions).map(option => option.value);
+            if (selectedInterests.length === 0) {
+                interests.classList.add('error');
+                interestsError.style.display = 'block';
+                isValid = false;
+            } else {
+                interests.classList.remove('error');
+                interestsError.style.display = 'none';
+            }
+            
+            // Validate availability
+            const availabilityCheckboxes = document.querySelectorAll('input[name="availability"]:checked');
+            const availabilityError = document.getElementById('availabilityError');
+            if (availabilityCheckboxes.length === 0) {
+                availabilityError.style.display = 'block';
+                isValid = false;
+            } else {
+                availabilityError.style.display = 'none';
+            }
+            
+            // Validate agreement
+            const agree = document.getElementById('agree');
+            const agreeError = document.getElementById('agreeError');
+            if (!agree.checked) {
+                agreeError.style.display = 'block';
+                isValid = false;
+            } else {
+                agreeError.style.display = 'none';
+            }
+            
+            // If form is valid, show success message
+            if (isValid) {
+                volunteerForm.reset();
+                successMessage.classList.remove('hidden');
+                setTimeout(() => {
+                    successMessage.classList.add('hidden');
+                }, 5000);
+            }
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
